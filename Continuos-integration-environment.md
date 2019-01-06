@@ -1,0 +1,3 @@
+Automatic builds are executed in Travis (open source) once the "master" branch is merged. After that, unit tests are executed. If everything suceed, a deploy to heroku is ocurred to the staging environment. 
+
+Here, QA Team can do their qa processes and test new functionality added. After that, at the end of every sprint (let's say 4 weeks) a release to the "master" branch is done and this triggers a build in Travis, which triggers the unit tests and then (if everything succeed) a deploy to the production environment is donde.
